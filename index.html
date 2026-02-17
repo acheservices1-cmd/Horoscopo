@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Horóscopo Diário | Política de Privacidade</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 40px;
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .language-switcher {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        
+        .language-switcher button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            margin-left: 10px;
+            font-size: 0.9em;
+            transition: background 0.3s;
+        }
+        
+        .language-switcher button:hover {
+            background: #764ba2;
+        }
+        
+        .language-switcher button.active {
+            background: #764ba2;
+            font-weight: bold;
+        }
+        
+        .lang-content {
+            display: none;
+        }
+        
+        .lang-content.active {
+            display: block;
+        }
+        
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 0.9em;
+        }
+        
+        h2 {
+            color: #764ba2;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+            border-bottom: 2px solid #f0f0f0;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #667eea;
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+        
+        ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+        
+        li {
+            margin-bottom: 8px;
+        }
+        
+        .contact {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 30px;
+            border-left: 4px solid #667eea;
+        }
+        
+        .contact strong {
+            color: #764ba2;
+        }
+        
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            color: #666;
+            font-size: 0.9em;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            margin-left: 10px;
+        }
+        
+        a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 1.8em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="language-switcher">
+            <button onclick="switchLanguage('pt')" id="btn-pt" class="active">🇧🇷 Português</button>
+            <button onclick="switchLanguage('en')" id="btn-en">🇺🇸 English</button>
+        </div>
+        
+        <!-- PORTUGUESE VERSION -->
+        <div id="content-pt" class="lang-content active">
+            <h1>Política de Privacidade <span class="badge">LGPD</span></h1>
+            <p class="subtitle">Horóscopo Diário - Última atualização: 17 de fevereiro de 2025</p>
+            
+            <h2>1. Introdução</h2>
+            <p>O Horóscopo Diário ("nós", "nosso", "aplicativo") respeita sua privacidade e está comprometido em proteger seus dados pessoais. Esta Política de Privacidade explica como coletamos, usamos e protegemos suas informações quando você usa nosso aplicativo.</p>
+            
+            <h2>2. Informações que Coletamos</h2>
+            
+            <h3>2.1 Informações Fornecidas por Você</h3>
+            <ul>
+                <li><strong>Signo do Zodíaco:</strong> Você escolhe seu signo durante o onboarding. Esta informação é armazenada localmente no seu dispositivo.</li>
+                <li><strong>Preferências de Notificação:</strong> Você pode escolher receber notificações diárias e definir o horário. Esta informação é armazenada localmente.</li>
+            </ul>
+            
+            <h3>2.2 Informações Coletadas Automaticamente</h3>
+            <ul>
+                <li><strong>Dados de Uso:</strong> Coletamos informações sobre como você usa o aplicativo (quais telas visita, frequência de uso) para melhorar nossos serviços.</li>
+                <li><strong>Identificadores do Dispositivo:</strong> Podemos coletar identificadores anônimos do dispositivo para fins de análise e publicidade.</li>
+            </ul>
+            
+            <h2>3. Como Usamos Suas Informações</h2>
+            <p>Usamos suas informações para:</p>
+            <ul>
+                <li><strong>Fornecer o Serviço:</strong> Exibir horóscopos diários personalizados para seu signo.</li>
+                <li><strong>Notificações:</strong> Enviar notificações diárias no horário escolhido por você.</li>
+                <li><strong>Melhorar o Aplicativo:</strong> Analisar o uso para melhorar a experiência do usuário.</li>
+                <li><strong>Publicidade:</strong> Exibir anúncios relevantes através do Google AdMob.</li>
+            </ul>
+            
+            <h2>4. Compartilhamento de Informações</h2>
+            
+            <h3>4.1 Serviços de Terceiros</h3>
+            <ul>
+                <li><strong>Google AdMob:</strong> Usamos o Google AdMob para exibir anúncios. O AdMob pode coletar dados para personalização de anúncios de acordo com a Política de Privacidade do Google.</li>
+                <li><strong>Armazenamento Local:</strong> Todas as suas preferências são armazenadas apenas no seu dispositivo usando Hive (banco de dados local).</li>
+            </ul>
+            
+            <h3>4.2 Não Compartilhamos</h3>
+            <ul>
+                <li>Não vendemos seus dados pessoais.</li>
+                <li>Não compartilhamos suas informações com terceiros para fins de marketing direto.</li>
+                <li>Não coletamos informações de pagamento (o aplicativo é gratuito).</li>
+            </ul>
+            
+            <h2>5. Seus Direitos (LGPD - Lei Geral de Proteção de Dados)</h2>
+            <p>De acordo com a Lei Geral de Proteção de Dados (LGPD) do Brasil, você tem o direito de:</p>
+            <ul>
+                <li><strong>Acesso:</strong> Solicitar acesso aos seus dados pessoais.</li>
+                <li><strong>Correção:</strong> Solicitar correção de dados incompletos ou desatualizados.</li>
+                <li><strong>Exclusão:</strong> Solicitar exclusão de seus dados pessoais.</li>
+                <li><strong>Portabilidade:</strong> Solicitar portabilidade dos seus dados.</li>
+                <li><strong>Revogação de Consentimento:</strong> Revogar seu consentimento a qualquer momento.</li>
+            </ul>
+            <p>Para exercer seus direitos, entre em contato conosco através do email fornecido abaixo.</p>
+            
+            <h2>6. Armazenamento de Dados</h2>
+            <ul>
+                <li><strong>Armazenamento Local:</strong> Todas as suas preferências (signo, notificações) são armazenadas apenas no seu dispositivo.</li>
+                <li><strong>Sem Backend:</strong> Não temos servidor backend. Todos os dados ficam no seu dispositivo.</li>
+                <li><strong>Exclusão:</strong> Você pode excluir todos os dados desinstalando o aplicativo.</li>
+            </ul>
+            
+            <h2>7. Publicidade</h2>
+            
+            <h3>7.1 Google AdMob</h3>
+            <p>Usamos o Google AdMob para exibir anúncios. O AdMob pode:</p>
+            <ul>
+                <li>Coletar dados de identificação do dispositivo</li>
+                <li>Usar cookies e tecnologias similares</li>
+                <li>Personalizar anúncios com base no seu uso do aplicativo</li>
+            </ul>
+            <p>Você pode optar por não receber anúncios personalizados nas configurações do Google AdMob.</p>
+            
+            <h3>7.2 Consentimento</h3>
+            <p>Ao usar o aplicativo, você concorda com a exibição de anúncios do Google AdMob.</p>
+            
+            <h2>8. Segurança</h2>
+            <p>Implementamos medidas de segurança técnicas e organizacionais para proteger seus dados:</p>
+            <ul>
+                <li>Armazenamento local criptografado</li>
+                <li>Sem transmissão de dados pessoais para servidores externos</li>
+                <li>Proteção contra acesso não autorizado</li>
+            </ul>
+            
+            <h2>9. Menores de Idade</h2>
+            <p>Nosso aplicativo não coleta intencionalmente informações de menores de 18 anos. Se você é menor de idade, peça permissão aos seus pais ou responsáveis antes de usar o aplicativo.</p>
+            
+            <h2>10. Alterações nesta Política</h2>
+            <p>Podemos atualizar esta Política de Privacidade periodicamente. Notificaremos você sobre mudanças significativas através do aplicativo ou por email.</p>
+            
+            <div class="contact">
+                <h2>11. Contato</h2>
+                <p>Se você tiver dúvidas sobre esta Política de Privacidade ou quiser exercer seus direitos sob a LGPD, entre em contato conosco:</p>
+                <p><strong>Email:</strong> <a href="mailto:acheservices1@gmail.com">acheservices1@gmail.com</a></p>
+                <p><strong>Assunto:</strong> Política de Privacidade - Horóscopo Diário</p>
+            </div>
+            
+            <h2>12. Consentimento</h2>
+            <p>Ao usar o Horóscopo Diário, você concorda com esta Política de Privacidade. Se você não concordar, por favor, não use o aplicativo.</p>
+            
+            <div class="footer">
+                <p><strong>Esta política está em conformidade com:</strong></p>
+                <p>LGPD (Lei Geral de Proteção de Dados - Lei nº 13.709/2018) | Regulamento Geral de Proteção de Dados (RGPD) da UE | Políticas do Google Play Store</p>
+            </div>
+        </div>
+        
+        <!-- ENGLISH VERSION -->
+        <div id="content-en" class="lang-content">
+            <h1>Privacy Policy <span class="badge">GDPR</span></h1>
+            <p class="subtitle">Horóscopo Diário - Last updated: February 17, 2025</p>
+            
+            <h2>1. Introduction</h2>
+            <p>Horóscopo Diário ("we", "our", "app") respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how we collect, use, and protect your information when you use our application.</p>
+            
+            <h2>2. Information We Collect</h2>
+            
+            <h3>2.1 Information You Provide</h3>
+            <ul>
+                <li><strong>Zodiac Sign:</strong> You choose your sign during onboarding. This information is stored locally on your device.</li>
+                <li><strong>Notification Preferences:</strong> You can choose to receive daily notifications and set the time. This information is stored locally.</li>
+            </ul>
+            
+            <h3>2.2 Automatically Collected Information</h3>
+            <ul>
+                <li><strong>Usage Data:</strong> We collect information about how you use the app (which screens you visit, frequency of use) to improve our services.</li>
+                <li><strong>Device Identifiers:</strong> We may collect anonymous device identifiers for analytics and advertising purposes.</li>
+            </ul>
+            
+            <h2>3. How We Use Your Information</h2>
+            <p>We use your information to:</p>
+            <ul>
+                <li><strong>Provide the Service:</strong> Display daily personalized horoscopes for your sign.</li>
+                <li><strong>Notifications:</strong> Send daily notifications at the time you choose.</li>
+                <li><strong>Improve the App:</strong> Analyze usage to improve user experience.</li>
+                <li><strong>Advertising:</strong> Display relevant ads through Google AdMob.</li>
+            </ul>
+            
+            <h2>4. Information Sharing</h2>
+            
+            <h3>4.1 Third-Party Services</h3>
+            <ul>
+                <li><strong>Google AdMob:</strong> We use Google AdMob to display ads. AdMob may collect data for ad personalization according to Google's Privacy Policy.</li>
+                <li><strong>Local Storage:</strong> All your preferences are stored only on your device using Hive (local database).</li>
+            </ul>
+            
+            <h3>4.2 We Do Not Share</h3>
+            <ul>
+                <li>We do not sell your personal data.</li>
+                <li>We do not share your information with third parties for direct marketing purposes.</li>
+                <li>We do not collect payment information (the app is free).</li>
+            </ul>
+            
+            <h2>5. Your Rights (GDPR / LGPD)</h2>
+            <p>In accordance with the General Data Protection Regulation (GDPR) and Brazil's LGPD (Lei Geral de Proteção de Dados), you have the right to:</p>
+            <ul>
+                <li><strong>Access:</strong> Request access to your personal data.</li>
+                <li><strong>Correction:</strong> Request correction of incomplete or outdated data.</li>
+                <li><strong>Deletion:</strong> Request deletion of your personal data.</li>
+                <li><strong>Portability:</strong> Request portability of your data.</li>
+                <li><strong>Revocation of Consent:</strong> Revoke your consent at any time.</li>
+            </ul>
+            <p>To exercise your rights, contact us via the email provided below.</p>
+            
+            <h2>6. Data Storage</h2>
+            <ul>
+                <li><strong>Local Storage:</strong> All your preferences (sign, notifications) are stored only on your device.</li>
+                <li><strong>No Backend:</strong> We do not have a backend server. All data stays on your device.</li>
+                <li><strong>Deletion:</strong> You can delete all data by uninstalling the app.</li>
+            </ul>
+            
+            <h2>7. Advertising</h2>
+            
+            <h3>7.1 Google AdMob</h3>
+            <p>We use Google AdMob to display ads. AdMob may:</p>
+            <ul>
+                <li>Collect device identification data</li>
+                <li>Use cookies and similar technologies</li>
+                <li>Personalize ads based on your app usage</li>
+            </ul>
+            <p>You can opt out of personalized ads in Google AdMob settings.</p>
+            
+            <h3>7.2 Consent</h3>
+            <p>By using the app, you agree to the display of Google AdMob ads.</p>
+            
+            <h2>8. Security</h2>
+            <p>We implement technical and organizational security measures to protect your data:</p>
+            <ul>
+                <li>Encrypted local storage</li>
+                <li>No transmission of personal data to external servers</li>
+                <li>Protection against unauthorized access</li>
+            </ul>
+            
+            <h2>9. Minors</h2>
+            <p>Our app does not intentionally collect information from minors under 18 years of age. If you are a minor, please ask permission from your parents or guardians before using the app.</p>
+            
+            <h2>10. Changes to This Policy</h2>
+            <p>We may update this Privacy Policy periodically. We will notify you of significant changes through the app or by email.</p>
+            
+            <div class="contact">
+                <h2>11. Contact</h2>
+                <p>If you have questions about this Privacy Policy or wish to exercise your rights under GDPR/LGPD, please contact us:</p>
+                <p><strong>Email:</strong> <a href="mailto:acheservices1@gmail.com">acheservices1@gmail.com</a></p>
+                <p><strong>Subject:</strong> Privacy Policy - Horóscopo Diário</p>
+            </div>
+            
+            <h2>12. Consent</h2>
+            <p>By using Horóscopo Diário, you agree to this Privacy Policy. If you do not agree, please do not use the app.</p>
+            
+            <div class="footer">
+                <p><strong>This policy complies with:</strong></p>
+                <p>LGPD (Lei Geral de Proteção de Dados - Law No. 13.709/2018) | General Data Protection Regulation (GDPR) | Google Play Store Policies</p>
+            </div>
+        </div>
+    </div>
+    
+    <script>
+        function switchLanguage(lang) {
+            // Hide all content
+            document.querySelectorAll('.lang-content').forEach(content => {
+                content.classList.remove('active');
+            });
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('.language-switcher button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Show selected language content
+            document.getElementById('content-' + lang).classList.add('active');
+            
+            // Add active class to selected button
+            document.getElementById('btn-' + lang).classList.add('active');
+            
+            // Save preference
+            localStorage.setItem('privacy-policy-lang', lang);
+        }
+        
+        // Load saved language preference
+        window.addEventListener('DOMContentLoaded', function() {
+            const savedLang = localStorage.getItem('privacy-policy-lang') || 'pt';
+            switchLanguage(savedLang);
+        });
+    </script>
+</body>
+</html>
